@@ -37,5 +37,20 @@ form.addEventListener('submit', function (e){
        const parcelas = toNumber(document.getElementById('parcelasRaw').replace(',',''),10);
 
        //validações
+        if(isNaN(preco) || preco <= 0) throw new Error('Informe um preço válido (>0).');
+        if(isNaN(desconto) || desconto <= 0) throw new Error('Desconto deve ser (>0).');
+        if(isNaN(taxa) || taxa <= 0) throw new Error('Taxa deve ser (>0).');
+        if(isNaN(parcelas) || parcelas <= 0) throw new Error('Numero de parcelas deve ser (>1).'); 
+        
+        //calculo
+        const precoComDesconto = preco * (1-desconto/100);
+        const i = taxa * (1-desconto/100);
+        const precoComDesconto = preco * (1-desconto/100);
+        const precoComDesconto = preco * (1-desconto/100);
+        
 
+
+    
+    
+    
 
